@@ -22,13 +22,14 @@ public class Balancer extends ChannelInboundHandlerAdapter {
     private final ReactiveMongoTemplate reactiveMongoTemplate;
 
     @Override
-    public void channelRead(final ChannelHandlerContext ctx, final Object msg) throws Exception {
+    public void channelRead(final ChannelHandlerContext ctx, final Object msg){
         balanceMap.entrySet().stream()
                 .min(Map.Entry.comparingByValue())
                 .ifPresent(entry -> {
             entry.setValue(entry.getValue() + 1);
             ctx.writeAndFlush(String.format("B1%03dB2%03dB3%03d%n", balanceMap.get("basket1"), balanceMap.get("basket2"), balanceMap.get("basket3")));
         });
+//        ctx.close(); //10x slower if connection reused turned off
     }
 
     public Balancer(final ReactiveMongoTemplate reactiveMongoTemplate) {
