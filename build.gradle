@@ -10,6 +10,11 @@ repositories {
 }
 
 dependencies {
+    implementation 'org.springframework.boot:spring-boot-starter:3.5.6'
+    implementation 'org.springframework.boot:spring-boot-starter-data-mongodb-reactive:3.5.6'
+    implementation 'io.netty:netty-all:4.2.6.Final'
+    compileOnly 'org.projectlombok:lombok:1.18.42'
+    annotationProcessor 'org.projectlombok:lombok:1.18.42'
     testImplementation platform('org.junit:junit-bom:5.9.1')
     testImplementation 'org.junit.jupiter:junit-jupiter'
 }
