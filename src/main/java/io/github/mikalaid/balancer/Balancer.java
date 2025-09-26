@@ -13,21 +13,28 @@ import java.util.concurrent.ConcurrentHashMap;
 @Component
 @Scope("prototype")
 public class Balancer extends ChannelInboundHandlerAdapter {
+    private static final  Map<String, Integer> balanceMap = new ConcurrentHashMap<>();
+    static {
+        balanceMap.put("basket1", 0);
+        balanceMap.put("basket2", 0);
+        balanceMap.put("basket3", 0);
+    }
     private final ReactiveMongoTemplate reactiveMongoTemplate;
 
     @Override
     public void channelRead(final ChannelHandlerContext ctx, final Object msg) throws Exception {
-        ctx.writeAndFlush("Hello from Balancer");
+        balanceMap.entrySet().stream()
+                .min(Map.Entry.comparingByValue())
+                .ifPresent(entry -> {
+            entry.setValue(entry.getValue() + 1);
+            ctx.writeAndFlush(String.format("B1%03dB2%03dB3%03d%n", balanceMap.get("basket1"), balanceMap.get("basket2"), balanceMap.get("basket3")));
+        });
     }
-
-    private final Map<String, Integer> balanceMap = new ConcurrentHashMap<>();
 
     public Balancer(final ReactiveMongoTemplate reactiveMongoTemplate) {
         this.reactiveMongoTemplate = reactiveMongoTemplate;
         subscribeToChange();
     }
-
-
 
     private void subscribeToChange() {
         reactiveMongoTemplate.changeStream("test_db", "test_collection", ChangeStreamOptions.builder().build(), Map.Entry.class)

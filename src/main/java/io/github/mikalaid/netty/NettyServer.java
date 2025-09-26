@@ -52,9 +52,11 @@ public class NettyServer implements SmartLifecycle {
         try {
             serverBootstrap.group(bossGroup, workerGroup)
                     .channel(NioServerSocketChannel.class)
-                    .childHandler(new SocketChannelChannelInitializer()
-                    )
-                    .option(ChannelOption.SO_BACKLOG, 128)
+                    .childHandler(new SocketChannelChannelInitializer())
+                    .option(ChannelOption.SO_REUSEADDR, true)
+                    .option(ChannelOption.TCP_NODELAY, true)
+                    .option(ChannelOption.SO_KEEPALIVE, true)
+                    .childOption(ChannelOption.TCP_NODELAY, true)
                     .childOption(ChannelOption.SO_KEEPALIVE, true);
 
             ChannelFuture future = serverBootstrap.bind(port).sync();
