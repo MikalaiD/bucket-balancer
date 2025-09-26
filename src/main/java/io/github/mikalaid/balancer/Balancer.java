@@ -2,6 +2,7 @@ package io.github.mikalaid.balancer;
 
 import io.netty.channel.ChannelHandlerContext;
 import io.netty.channel.ChannelInboundHandlerAdapter;
+import org.springframework.context.annotation.Scope;
 import org.springframework.data.mongodb.core.ChangeStreamOptions;
 import org.springframework.data.mongodb.core.ReactiveMongoTemplate;
 import org.springframework.stereotype.Component;
@@ -10,6 +11,7 @@ import java.util.Map;
 import java.util.concurrent.ConcurrentHashMap;
 
 @Component
+@Scope("prototype")
 public class Balancer extends ChannelInboundHandlerAdapter {
     private final ReactiveMongoTemplate reactiveMongoTemplate;
 

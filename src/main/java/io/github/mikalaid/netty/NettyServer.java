@@ -13,30 +13,38 @@ import io.netty.channel.nio.NioIoHandler;
 import io.netty.channel.socket.SocketChannel;
 import io.netty.channel.socket.nio.NioServerSocketChannel;
 import lombok.extern.slf4j.Slf4j;
+import org.springframework.beans.factory.ObjectProvider;
+import org.springframework.beans.factory.annotation.Value;
 import org.springframework.context.SmartLifecycle;
 import org.springframework.stereotype.Component;
-import org.springframework.beans.factory.annotation.Value;
 
 
 @Component
 @Slf4j
 @ChannelHandler.Sharable
 public class NettyServer implements SmartLifecycle {
-    private final Balancer balancer;
+    private final ObjectProvider<Decoder> decoderProvider;
+    private final ObjectProvider<Encoder> encoderProvider;
+    private final ObjectProvider<Balancer> balancerProvider;
     private final ServerBootstrap serverBootstrap;
     private final EventLoopGroup bossGroup;
     private final EventLoopGroup workerGroup;
     private Channel serverChannel;
     private volatile boolean running = false;
 
-    @Value("${netty.server.port:8089}")
-    private int port;
+    private final int port;
 
-    public NettyServer(Balancer balancer) {
-        this.bossGroup =  new MultiThreadIoEventLoopGroup(NioIoHandler.newFactory());
+    public NettyServer(ObjectProvider<Decoder> decoderProvider,
+                       ObjectProvider<Encoder> encoderProvider,
+                       ObjectProvider<Balancer> balancerProvider,
+                       @Value("${netty.server.port:8089}") int port) {
+        this.bossGroup = new MultiThreadIoEventLoopGroup(NioIoHandler.newFactory());
         this.workerGroup = new MultiThreadIoEventLoopGroup(NioIoHandler.newFactory());
         this.serverBootstrap = new ServerBootstrap();
-        this.balancer = balancer;
+        this.decoderProvider = decoderProvider;
+        this.encoderProvider = encoderProvider;
+        this.balancerProvider = balancerProvider;
+        this.port = port;
     }
 
     @Override
@@ -89,8 +97,8 @@ public class NettyServer implements SmartLifecycle {
 
     private class SocketChannelChannelInitializer extends ChannelInitializer<SocketChannel> {
         @Override
-        public void initChannel(SocketChannel ch){
-            ch.pipeline().addLast(new Decoder()).addLast(new Encoder()).addLast(balancer);
+        public void initChannel(SocketChannel ch) {
+            ch.pipeline().addLast(decoderProvider.getObject()).addLast(encoderProvider.getObject()).addLast(balancerProvider.getObject());
         }
     }
 }
