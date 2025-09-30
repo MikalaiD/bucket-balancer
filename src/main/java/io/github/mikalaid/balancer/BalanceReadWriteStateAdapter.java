@@ -52,7 +52,7 @@ public class BalanceReadWriteStateAdapter {
     }
 
     private void subscribeToChange() {
-        reactiveMongoTemplate.changeStream("test_db", "balance_collection", ChangeStreamOptions.builder().build(), BalanceEntry.class)
+        reactiveMongoTemplate.changeStream("test_db", "test_collection", ChangeStreamOptions.builder().build(), BalanceEntry.class)
                 .doOnNext(changeEvent -> {
                     final var balanceEntry = changeEvent.getBody();
                     internalState.put(balanceEntry.getKey(), balanceEntry.getValue());
