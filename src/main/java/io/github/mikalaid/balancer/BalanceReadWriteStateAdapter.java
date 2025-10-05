@@ -1,5 +1,6 @@
 package io.github.mikalaid.balancer;
 
+import com.mongodb.client.model.changestream.OperationType;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.data.mongodb.core.ChangeStreamOptions;
 import org.springframework.data.mongodb.core.ReactiveMongoTemplate;
@@ -10,7 +11,9 @@ import org.springframework.stereotype.Component;
 import reactor.util.retry.Retry;
 
 import java.time.Duration;
+import java.util.LinkedHashMap;
 import java.util.Map;
+import java.util.Objects;
 import java.util.concurrent.ConcurrentHashMap;
 
 @Component
@@ -52,11 +55,15 @@ public class BalanceReadWriteStateAdapter {
     }
 
     private void subscribeToChange() {
-        reactiveMongoTemplate.changeStream("test_db", "test_collection", ChangeStreamOptions.builder().build(), BalanceEntry.class)
-                .doOnNext(changeEvent -> {
-                    final var balanceEntry = changeEvent.getBody();
-                    internalState.put(balanceEntry.getKey(), balanceEntry.getValue());
-                })
+        reactiveMongoTemplate.changeStream("test_db", "test_collection", ChangeStreamOptions.builder().build(), LinkedHashMap.class)
+                .filter(changeEvent->OperationType.UPDATE.equals(changeEvent.getOperationType()))
+                .doOnNext(changeEvent ->
+                    Objects.requireNonNull(Objects.requireNonNull(changeEvent.getRaw().getUpdateDescription()).getUpdatedFields()).forEach((key, value) -> {
+                        if (value.isInt32()) {
+                            internalState.put(key, value.asInt32().getValue());
+                        }
+                    })
+                )
                 .doOnError(error -> log.warn("Change stream error, will retry: {}", error.getMessage()))
                 .retryWhen(Retry.backoff(Long.MAX_VALUE, Duration.ofSeconds(1))
                         .maxBackoff(Duration.ofMinutes(1)))

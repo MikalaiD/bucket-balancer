@@ -1,0 +1,3604 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testResults version="1.2">
+<sample t="10" it="0" lt="10" ct="1" ts="1759559793989" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="1" na="1">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0001B0000C0000
+</responseData>
+</sample>
+<sample t="4" it="0" lt="4" ct="1" ts="1759559794079" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="1" na="1">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0001B0001C0000
+</responseData>
+</sample>
+<sample t="9" it="0" lt="9" ct="1" ts="1759559794167" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="2" na="2">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0001B0001C0001
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559794241" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="2" na="2">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0002B0001C0001
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559794265" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="2" na="2">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0002B0001C0001
+</responseData>
+</sample>
+<sample t="6" it="0" lt="6" ct="0" ts="1759559794317" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="2" na="2">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0003B0002C0001
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559794359" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="2" na="2">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0003B0002C0002
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559794404" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="3" na="3">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0003B0003C0002
+</responseData>
+</sample>
+<sample t="5" it="0" lt="5" ct="3" ts="1759559794424" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="3" na="3">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0003B0003C0002
+</responseData>
+</sample>
+<sample t="5" it="0" lt="5" ct="1" ts="1759559794448" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="3" na="3">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0003B0003C0003
+</responseData>
+</sample>
+<sample t="4" it="0" lt="4" ct="1" ts="1759559794506" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="3" na="3">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0003B0004C0003
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559794535" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="3" na="3">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0004B0004C0003
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559794559" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="3" na="3">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0004B0004C0004
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559794634" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0005B0005C0004
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559794634" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0005B0005C0004
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559794641" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0005B0005C0004
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559794680" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0005B0005C0005
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559794717" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0005B0007C0005
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559794776" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0006B0007C0006
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559794786" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0006B0007C0006
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559794790" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0006B0007C0006
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559794807" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0006B0007C0006
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559794895" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0009B0007C0007
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559794909" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0009B0007C0007
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559794909" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0009B0007C0007
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559794937" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0009B0008C0007
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559794995" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0009B0009C0009
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559795000" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0009B0009C0009
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559795017" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0009B0009C0009
+</responseData>
+</sample>
+<sample t="4" it="0" lt="4" ct="0" ts="1759559795023" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0009B0009C0009
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559795083" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0010B0012C0009
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559795094" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0010B0012C0009
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559795127" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0010B0012C0010
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559795139" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0010B0012C0010
+</responseData>
+</sample>
+<sample t="2" it="0" lt="1" ct="0" ts="1759559795178" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0011B0012C0010
+</responseData>
+</sample>
+<sample t="4" it="0" lt="4" ct="1" ts="1759559795214" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0012B0012C0011
+</responseData>
+</sample>
+<sample t="4" it="0" lt="4" ct="1" ts="1759559795237" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0012B0012C0012
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559795252" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0013B0012C0012
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559795285" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0013B0013C0012
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559795317" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0014B0013C0012
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559795328" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0014B0013C0012
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559795366" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0014B0013C0013
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559795381" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0014B0015C0013
+</responseData>
+</sample>
+<sample t="4" it="0" lt="4" ct="1" ts="1759559795458" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0015B0015C0014
+</responseData>
+</sample>
+<sample t="4" it="0" lt="3" ct="1" ts="1759559795472" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0015B0015C0014
+</responseData>
+</sample>
+<sample t="12" it="0" lt="12" ct="1" ts="1759559795464" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0015B0015C0014
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559795503" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0015B0015C0015
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559795521" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0015B0015C0015
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559795576" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0017B0016C0016
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559795582" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0017B0016C0016
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559795585" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0017B0016C0016
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559795615" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0017B0017C0016
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559795677" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0017B0018C0017
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559795691" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0017B0019C0017
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559795711" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0017B0019C0017
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559795743" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0018B0019C0018
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559795794" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0018B0019C0019
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559795820" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0019B0019C0019
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="1" ts="1759559795839" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0019B0019C0019
+</responseData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="1759559795861" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0020B0019C0019
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559795903" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0021B0020C0019
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="1" ts="1759559795941" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0022B0020C0019
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="1" ts="1759559795968" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0022B0020C0020
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559795981" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0022B0021C0020
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559795990" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0022B0021C0020
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559796023" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0022B0021C0021
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559796048" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0022B0021C0021
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559796102" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0022B0022C0024
+</responseData>
+</sample>
+<sample t="4" it="0" lt="4" ct="0" ts="1759559796135" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0022B0022C0024
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559796149" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0022B0022C0024
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559796166" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0023B0022C0024
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559796208" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0023B0024C0024
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559796237" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0024B0024C0024
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559796244" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0024B0024C0024
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559796253" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0024B0024C0024
+</responseData>
+</sample>
+<sample t="4" it="0" lt="4" ct="0" ts="1759559796291" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0027B0025C0024
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559796311" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0027B0025C0024
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559796350" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0027B0025C0025
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559796350" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0027B0025C0025
+</responseData>
+</sample>
+<sample t="4" it="0" lt="4" ct="1" ts="1759559796427" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0027B0027C0026
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559796429" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0027B0027C0026
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559796439" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0027B0027C0026
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559796505" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0027B0029C0027
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559796511" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0027B0029C0027
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559796542" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0028B0029C0027
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559796554" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0028B0029C0027
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559796611" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0028B0029C0028
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559796626" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0029B0029C0029
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="0" ts="1759559796653" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0030B0029C0029
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559796677" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0030B0030C0029
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559796713" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0030B0030C0030
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559796736" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0031B0030C0030
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559796738" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0031B0030C0030
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559796779" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0031B0031C0030
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559796817" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0032B0031C0031
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559796822" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0032B0031C0031
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559796827" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0033B0031C0031
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559796878" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0033B0032C0032
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559796880" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0033B0032C0032
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559796924" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0033B0032C0033
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559796927" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0033B0032C0033
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559796963" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0034B0033C0033
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559796994" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0034B0035C0033
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559797009" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0034B0035C0034
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559797025" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0034B0035C0034
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559797088" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0036B0035C0035
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559797096" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0036B0035C0035
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559797129" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0036B0035C0035
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559797144" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0036B0035C0035
+</responseData>
+</sample>
+<sample t="5" it="0" lt="5" ct="1" ts="1759559797182" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0038B0036C0035
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559797226" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0039B0036C0035
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559797258" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0039B0036C0036
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559797258" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0039B0036C0036
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559797283" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0039B0037C0036
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559797314" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0039B0038C0037
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559797318" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0039B0038C0037
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559797334" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0039B0038C0037
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559797385" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0039B0040C0039
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559797433" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0040B0040C0039
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559797435" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0040B0040C0039
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559797478" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0040B0040C0040
+</responseData>
+</sample>
+<sample t="4" it="0" lt="4" ct="0" ts="1759559797482" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0040B0040C0040
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559797544" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0041B0041C0041
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559797580" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0041B0042C0041
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559797586" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0042B0041C0041
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559797590" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0042B0041C0041
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559797675" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0043B0042C0042
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559797680" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0043B0042C0042
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559797680" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0043B0042C0042
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559797709" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0043B0042C0042
+</responseData>
+</sample>
+<sample t="4" it="0" lt="3" ct="1" ts="1759559797760" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0043B0043C0044
+</responseData>
+</sample>
+<sample t="4" it="0" lt="4" ct="1" ts="1759559797779" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0043B0043C0045
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559797792" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0043B0043C0045
+</responseData>
+</sample>
+<sample t="8" it="0" lt="8" ct="1" ts="1759559797847" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0044B0045C0045
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559797857" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0044B0045C0045
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559797880" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0044B0045C0045
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="0" ts="1759559797890" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0045B0045C0045
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559797933" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0046B0046C0045
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559797999" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0047B0046C0046
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559798004" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0047B0046C0046
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559798010" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0047B0046C0046
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559798022" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0047B0046C0046
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559798107" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0047B0047C0049
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559798109" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0047B0047C0049
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559798123" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0047B0047C0049
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559798171" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0048B0047C0049
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559798194" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0048B0049C0049
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559798221" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0049B0049C0049
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559798244" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0050B0049C0049
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559798249" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0050B0049C0049
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559798255" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0050B0049C0049
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559798305" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0053B0050C0049
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559798371" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0053B0050C0050
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559798371" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0053B0050C0050
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559798407" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0053B0051C0050
+</responseData>
+</sample>
+<sample t="4" it="0" lt="4" ct="0" ts="1759559798431" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0053B0051C0050
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559798474" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0053B0052C0052
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="0" ts="1759559798473" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0053B0053C0051
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559798509" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0053B0053C0052
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="0" ts="1759559798516" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0053B0053C0052
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559798574" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0053B0055C0053
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559798600" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0053B0055C0053
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559798615" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0054B0055C0053
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559798651" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0054B0055C0054
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559798661" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0054B0055C0054
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559798694" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0055B0055C0054
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559798711" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0056B0055C0055
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559798724" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0056B0055C0055
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559798777" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0057B0056C0056
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559798807" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0057B0056C0056
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559798820" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0057B0057C0056
+</responseData>
+</sample>
+<sample t="4" it="0" lt="4" ct="1" ts="1759559798848" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0057B0057C0057
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="0" ts="1759559798849" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0057B0057C0057
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559798928" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0058B0058C0058
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559798945" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0058B0058C0058
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="1" ts="1759559798954" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0058B0058C0058
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559798971" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0058B0058C0058
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559798998" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0059B0058C0058
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559799047" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0062B0059C0058
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559799094" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0062B0059C0059
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559799099" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0062B0059C0059
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559799098" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0062B0059C0059
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559799166" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0062B0060C0061
+</responseData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="1759559799173" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0062B0060C0061
+</responseData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="1759559799199" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0062B0061C0061
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559799232" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0062B0062C0061
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559799236" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0062B0062C0061
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559799290" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0062B0064C0062
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559799320" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0062B0064C0062
+</responseData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="1759559799332" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0063B0064C0062
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="1" ts="1759559799352" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0063B0064C0062
+</responseData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="1759559799394" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0064B0064C0064
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="1" ts="1759559799407" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0064B0064C0064
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="1" ts="1759559799418" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0064B0064C0064
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559799453" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0065B0064C0064
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559799515" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0065B0065C0066
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559799533" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0065B0065C0066
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559799536" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0065B0065C0066
+</responseData>
+</sample>
+<sample t="4" it="0" lt="4" ct="1" ts="1759559799614" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0066B0067C0066
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559799623" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0066B0067C0066
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559799660" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0067B0067C0066
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559799671" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0067B0067C0066
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559799733" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0069B0067C0067
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559799753" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0069B0067C0067
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559799796" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0069B0068C0067
+</responseData>
+</sample>
+<sample t="4" it="0" lt="4" ct="2" ts="1759559799816" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0069B0068C0068
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559799822" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0069B0068C0068
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="0" ts="1759559799848" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0069B0069C0068
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559799853" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0069B0069C0068
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559799858" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0069B0069C0068
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559799903" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0069B0073C0069
+</responseData>
+</sample>
+<sample t="4" it="0" lt="4" ct="1" ts="1759559799932" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0069B0073C0069
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="0" ts="1759559799944" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0070B0073C0069
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559799967" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0070B0073C0069
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559799993" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0070B0073C0070
+</responseData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="1759559800005" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0071B0073C0070
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559800023" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0071B0073C0070
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559800091" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0074B0073C0071
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="1" ts="1759559800134" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0074B0073C0071
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="1" ts="1759559800142" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0074B0073C0071
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="1" ts="1759559800144" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0074B0073C0071
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="1" ts="1759559800146" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0074B0073C0071
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559800198" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0074B0074C0075
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559800224" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0074B0074C0075
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559800256" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0075B0074C0075
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559800267" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0075B0075C0075
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559800304" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0076B0075C0075
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="0" ts="1759559800315" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0076B0075C0075
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559800374" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0078B0076C0075
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559800400" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0078B0076C0075
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559800421" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0078B0076C0076
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559800426" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0078B0076C0076
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559800457" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0078B0077C0076
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559800491" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0078B0078C0077
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559800505" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0078B0078C0078
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="2" ts="1759559800516" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0078B0078C0078
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="1" ts="1759559800535" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0078B0078C0078
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559800565" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0079B0078C0078
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559800605" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0079B0081C0079
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="1" ts="1759559800606" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0079B0081C0079
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="1" ts="1759559800627" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0079B0081C0079
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="1" ts="1759559800691" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0080B0081C0081
+</responseData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="1759559800703" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0080B0081C0081
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="1" ts="1759559800706" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0080B0081C0081
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559800723" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0080B0081C0081
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="1" ts="1759559800735" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0081B0081C0081
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="1" ts="1759559800768" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0082B0082C0081
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559800796" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0082B0082C0081
+</responseData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="1759559800825" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0084B0082C0081
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="1" ts="1759559800857" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0084B0083C0082
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559800899" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0084B0084C0082
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="1" ts="1759559800936" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0084B0084C0083
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559800957" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0084B0084C0084
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559800964" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0084B0084C0084
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559800996" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0085B0084C0084
+</responseData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="1759559801008" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0085B0084C0084
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="1" ts="1759559801040" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0085B0084C0086
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559801048" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0085B0084C0086
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559801089" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0085B0084C0086
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559801096" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0085B0084C0086
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559801124" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0085B0084C0086
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559801169" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0086B0085C0086
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559801174" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0086B0085C0086
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559801186" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0086B0085C0086
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559801203" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0091B0085C0086
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559801209" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0091B0085C0086
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559801251" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0091B0087C0087
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559801274" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0091B0089C0087
+</responseData>
+</sample>
+<sample t="4" it="0" lt="4" ct="0" ts="1759559801315" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0091B0089C0088
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559801328" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0091B0089C0088
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559801389" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0091B0090C0090
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559801414" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0091B0090C0090
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559801413" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0091B0090C0090
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559801478" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0091B0092C0091
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559801478" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0091B0092C0091
+</responseData>
+</sample>
+<sample t="4" it="0" lt="4" ct="1" ts="1759559801519" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0092B0092C0091
+</responseData>
+</sample>
+<sample t="8" it="0" lt="8" ct="0" ts="1759559801515" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0092B0092C0091
+</responseData>
+</sample>
+<sample t="7" it="0" lt="7" ct="1" ts="1759559801583" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0094B0092C0092
+</responseData>
+</sample>
+<sample t="5" it="0" lt="5" ct="0" ts="1759559801586" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0094B0092C0092
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="0" ts="1759559801607" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0093B0093C0092
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="1" ts="1759559801635" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0095B0093C0092
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559801707" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0095B0094C0093
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559801711" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0095B0094C0093
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="1" ts="1759559801726" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0095B0094C0093
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559801740" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0095B0094C0093
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="1" ts="1759559801811" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0095B0095C0096
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="1" ts="1759559801811" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0095B0095C0096
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559801840" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0095B0095C0096
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559801841" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0095B0095C0096
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559801924" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0096B0098C0096
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559801927" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0096B0098C0096
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559801934" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0096B0098C0096
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559802017" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0098B0098C0097
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559802036" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0098B0098C0097
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559802040" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0098B0098C0097
+</responseData>
+</sample>
+<sample t="4" it="0" lt="4" ct="1" ts="1759559802076" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0098B0098C0098
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559802134" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0099B0098C0100
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559802153" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0099B0098C0100
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559802153" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0099B0098C0100
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559802202" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0099B0099C0100
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559802211" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0099B0099C0100
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559802220" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0101B0099C0100
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559802263" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0101B0101C0100
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559802301" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0101B0101C0101
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559802330" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0101B0102C0101
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559802338" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0101B0102C0101
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559802405" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0102B0102C0102
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559802422" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0102B0102C0103
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559802430" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0102B0102C0103
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559802485" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0104B0103C0103
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559802499" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0104B0103C0103
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559802503" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0104B0103C0103
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559802555" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0104B0105C0104
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559802596" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0105B0105C0104
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559802597" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0105B0105C0104
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559802614" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0105B0105C0104
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559802678" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0107B0105C0105
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559802684" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0107B0105C0105
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559802751" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0107B0106C0106
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559802782" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0107B0106C0106
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559802798" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0107B0107C0106
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559802807" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0107B0107C0106
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559802905" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0107B0109C0107
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559802912" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0107B0109C0107
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559802921" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0107B0109C0107
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559802927" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0107B0109C0107
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559803005" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0108B0109C0110
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559803008" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0108B0109C0110
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559803023" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0108B0109C0110
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559803053" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0110B0109C0110
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="0" ts="1759559803088" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0110B0110C0110
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559803105" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0111B0110C0110
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559803134" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0111B0110C0110
+</responseData>
+</sample>
+<sample t="5" it="0" lt="5" ct="1" ts="1759559803145" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0111B0111C0110
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="1" ts="1759559803160" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0111B0111C0110
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559803212" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0111B0114C0111
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559803258" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0112B0114C0111
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559803271" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0112B0114C0111
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559803276" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0112B0114C0111
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559803330" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0113B0114C0112
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559803333" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0113B0114C0112
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559803358" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0114B0114C0112
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559803367" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0114B0114C0112
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559803413" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0115B0114C0114
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559803453" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0115B0114C0115
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559803489" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0115B0115C0115
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559803500" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0115B0115C0115
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559803500" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0115B0115C0115
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559803555" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0116B0116C0116
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559803584" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0116B0117C0116
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559803600" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0117B0117C0116
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559803606" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0117B0117C0116
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559803639" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0117B0117C0117
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559803693" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0118B0118C0117
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559803701" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0118B0118C0117
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559803718" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0119B0118C0117
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559803769" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0119B0120C0118
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559803776" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0119B0120C0118
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559803813" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0119B0120C0119
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559803837" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0119B0120C0119
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559803894" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0120B0120C0120
+</responseData>
+</sample>
+<sample t="5" it="0" lt="5" ct="0" ts="1759559803908" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0120B0120C0121
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559803925" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0120B0120C0121
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559803940" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0121B0120C0121
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559804013" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0123B0121C0121
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559804023" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0123B0121C0121
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559804043" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0123B0121C0121
+</responseData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="1759559804079" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0123B0123C0122
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559804109" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0123B0123C0122
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559804142" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0123B0123C0123
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559804182" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-1" dt="text" by="16" sby="0" ng="4" na="4">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0123B0123C0123
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559804188" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="3" na="3">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0124B0123C0123
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559804213" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="3" na="3">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0124B0123C0123
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559804263" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="3" na="3">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0125B0124C0125
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559804304" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="3" na="3">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0125B0125C0125
+</responseData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="1759559804320" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="3" na="3">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0125B0125C0125
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559804351" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="3" na="3">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0126B0125C0125
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559804386" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="3" na="3">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0126B0126C0125
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559804426" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="3" na="3">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0126B0126C0126
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559804468" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="3" na="3">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0127B0127C0126
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559804469" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="3" na="3">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0127B0127C0126
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559804497" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="3" na="3">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0127B0127C0126
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559804559" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="3" na="3">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0127B0129C0127
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559804594" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="3" na="3">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0128B0129C0127
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559804593" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="3" na="3">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0128B0129C0127
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559804673" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-2" dt="text" by="16" sby="0" ng="3" na="3">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0129B0129C0128
+</responseData>
+</sample>
+<sample t="4" it="0" lt="4" ct="1" ts="1759559804678" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="2" na="2">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0129B0129C0128
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559804727" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="2" na="2">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0129B0129C0129
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559804770" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="2" na="2">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0130B0129C0130
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559804820" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="2" na="2">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0130B0130C0130
+</responseData>
+</sample>
+<sample t="3" it="0" lt="3" ct="1" ts="1759559804901" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="2" na="2">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0131B0130C0130
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559804940" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="2" na="2">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0131B0131C0130
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559804942" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="2" na="2">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0131B0131C0130
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559805053" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="2" na="2">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0131B0132C0131
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559805067" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="2" na="2">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0131B0132C0131
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559805127" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="2" na="2">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0132B0132C0132
+</responseData>
+</sample>
+<sample t="1" it="0" lt="1" ct="0" ts="1759559805173" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-3" dt="text" by="16" sby="0" ng="2" na="2">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0133B0132C0132
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="1" ts="1759559805227" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="1" na="1">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0133B0133C0132
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559805314" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="1" na="1">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0133B0133C0133
+</responseData>
+</sample>
+<sample t="2" it="0" lt="2" ct="0" ts="1759559805429" s="true" lb="TCP message sampler" rc="200" rm="OK" tn="Netty Server Load Test 1-4" dt="text" by="16" sby="0" ng="1" na="1">
+  <assertionResult>
+    <name>Response Assertion</name>
+    <failure>false</failure>
+    <error>false</error>
+  </assertionResult>
+  <responseData class="java.lang.String">A0134B0133C0133
+</responseData>
+</sample>
+
+</testResults>
